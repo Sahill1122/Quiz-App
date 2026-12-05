@@ -35,6 +35,9 @@ const b_text = document.getElementById("b_text");
 const c_text = document.getElementById("c_text");
 const d_text = document.getElementById("d_text");
 const submitButton = document.getElementById("submit");
+const progress = document.getElementById("progress");
+
+
 let currentQuiz = 0;
 let score = 0;
 const deselectAnswers = () => {
@@ -49,6 +52,7 @@ const getSelected = () => {
 };
 const loadQuiz = () => {
     deselectAnswers();
+    progress.innerText = `Question ${currentQuiz + 1} of ${quizData.length}`;
     const currentQuizData = quizData[currentQuiz];
     questionElement.innerText = currentQuizData.question;
     a_text.innerText = currentQuizData.a;
