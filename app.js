@@ -27,6 +27,8 @@ const quizData = [{
     d: "none of the above",
     correct: "b",
 }, ];
+quizData.sort(() => Math.random() - 0.5);
+
 const quiz = document.getElementById("quiz");
 const answerElements = document.querySelectorAll(".answer");
 const questionElement = document.getElementById("question");
@@ -76,3 +78,7 @@ submitButton.addEventListener("click", () => {
         }
     }
 });
+
+
+
+
