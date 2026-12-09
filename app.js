@@ -76,6 +76,8 @@ submitButton.addEventListener("click", () => {
                 <button onclick="location.reload()">Play Again</button>
             `;
         }
+    } else {
+        document.getElementById("error").innerText = "Please select an answer first.";
     }
 });
 
