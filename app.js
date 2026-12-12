@@ -54,6 +54,7 @@ const getSelected = () => {
 };
 const loadQuiz = () => {
     deselectAnswers();
+    document.getElementById("error").innerText = "";
     progress.innerText = `Question ${currentQuiz + 1} of ${quizData.length}`;
     const currentQuizData = quizData[currentQuiz];
     questionElement.innerText = currentQuizData.question;
@@ -62,6 +63,8 @@ const loadQuiz = () => {
     c_text.innerText = currentQuizData.c;
     d_text.innerText = currentQuizData.d;
 };
+
+
 loadQuiz();
 submitButton.addEventListener("click", () => {
     const answer = getSelected();
