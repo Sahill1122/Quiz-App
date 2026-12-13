@@ -77,3 +77,9 @@ button:focus {
     margin: 0 0 1rem;
     font-size: 0.9rem;
 }
+#error {
+    color: #c0392b;
+    text-align: center;
+    margin: 0 0 1rem;
+    font-size: 0.9rem;
+}
